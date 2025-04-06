@@ -7,7 +7,7 @@
 ```bash
 
 Install-Package CICD
-``
+````
 ## Пример использования
 
 ```bash
